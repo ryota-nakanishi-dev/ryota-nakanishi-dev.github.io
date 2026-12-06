@@ -2,7 +2,8 @@ baseURL = 'https://ryota-nakanishi-dev.github.io/'
 relativeURLs = true
 defaultContentLanguage = 'ja'
 locale = 'ja'
-title = 'Ryota NAKANISHI'
+title = ''
+copyright = 'Ryota Nakanishi'
 theme = 'mainroad'
 
 
