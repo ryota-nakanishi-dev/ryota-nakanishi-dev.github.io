@@ -55,3 +55,6 @@ mainSections = []
     list = "right"
     single = "right"
     widgets = ["news"]
+
+[markup.goldmark.renderer]
+  unsafe = true
