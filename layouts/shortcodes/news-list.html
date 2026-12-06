@@ -1,0 +1,8 @@
+<ul>
+{{ range (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+  <li>
+    <strong>{{ .Date.Format "2006.01.02" }}</strong><br>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  </li>
+{{ end }}
+</ul>
