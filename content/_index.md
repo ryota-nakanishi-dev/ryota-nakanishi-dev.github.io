@@ -33,11 +33,12 @@ draft: false
 
 ## 所属学会
 * 日本フルードパワーシステム学会
+* 計測自動制御学会
 
 ---
 ## 連絡先・リンク (Contact & Links)
 
-* ✉️ **Email**: [bq21043@shibaura-it.ac.jp](mailto:bq21043@shibaura-it.ac.jp)
+* ✉️ **Email**: [bq21043@shibaura-it.ac.jp](mailto:bq21043[at]shibaura-it.ac.jp)
 * 🐙 **GitHub**: [github.com/ryota-nakanishi-dev](https://github.com/ryota-nakanishi-dev)
 
 ---
