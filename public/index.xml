@@ -10,9 +10,37 @@
 		
 		
 		
-			<lastBuildDate>Tue, 25 Aug 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>共著者が電気学会産業計測研究会にて1件の口頭発表を行いました．</title>
+				<link>http://localhost:1313/posts/denki2026/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/denki2026/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>日本フルードパワーシステム学会2026年度秋季講演会にて1件の発表を行いました</title>
+				<link>http://localhost:1313/posts/jfps2026aki/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/jfps2026aki/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>SICE産業応用部門2026年度大会流体計測シンポジウムにて2件の発表を行いました</title>
+				<link>http://localhost:1313/posts/sice2026award/</link>
+				<pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/sice2026award/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>最近のお知らせ</title>
+				<link>http://localhost:1313/posts/news1/</link>
+				<pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/news1/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.11.27&lt;/strong&gt;&#xA;日本フルードパワーシステム学会2026年度秋季講演会にて1件の発表を行いました。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.11.19&lt;/strong&gt;&#xA;計測自動制御学会（SICE）産業応用部門大会流体計測シンポジウムにて2件の発表を行いました。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.06.19&lt;/strong&gt;&lt;br&gt;&#xA;日本フルードパワーシステム学会2026年度春季講演会にて2件の発表を行いました。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2025.11.25&lt;/strong&gt;&lt;br&gt;&#xA;計測自動制御学会（SICE）産業応用部門大会流体計測シンポジウムにて1件の発表を行いました。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
 			<item>
 				<title>About Me</title>
 				<link>http://localhost:1313/about/</link>
@@ -25,7 +53,7 @@
 				<link>http://localhost:1313/publications/</link>
 				<pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/publications/</guid>
-				<description>&lt;h2 id=&#34;学術論文査読あり&#34;&gt;学術論文（査読あり）&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Coming Soon&amp;hellip;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;国内学会発表&#34;&gt;国内学会発表&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;中西凌大&lt;/strong&gt;，川上幸男，空気圧ハイブリッドグリッパの検討，2026年春季フルードパワーシステム講演会講演論文集，pp.89-91，2026．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;中谷槙之介，&lt;strong&gt;中西凌大&lt;/strong&gt;，村山栄治，川上幸男，PWM駆動を適用した空気圧シリンダメータアウト回路に関する検討，2026年春季フルードパワーシステム講演会講演論文集，pp.86-88，2026．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;中西凌大&lt;/strong&gt;，川上幸男，空気圧ハイブリッドグリッパの開発，2025年度計測自動制御学会産業応用部門大会流体制御シンポジウム．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;国際会議&#34;&gt;国際会議&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Coming Soon&amp;hellip;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;hr&gt;</description>
+				<description>&lt;h2 id=&#34;学術論文査読あり&#34;&gt;学術論文（査読あり）&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Coming Soon&amp;hellip;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;国内学会発表&#34;&gt;国内学会発表&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;池内拓斗，&lt;strong&gt;中西凌大&lt;/strong&gt;，川上幸男，桑原央明，空気圧人工筋肉を用いた異形配管対応型可変剛性・姿勢制御移動モジュール，電気学会産業計測研究会，2026．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;中西凌大&lt;/strong&gt;，中谷槙之介，村山栄治，川上幸男，PWM駆動高速電磁弁を用いたメータアウト回路の検討，2026年春季フルードパワーシステム講演会講演論文集，pp.122-124，2026．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;中西凌大&lt;/strong&gt;，中谷槙之介，村山栄治，川上幸男，高速電磁弁を用いたロッドレスシリンダメータアウト回路の検討，2026年度計測自動制御学会産業応用部門大会流体制御シンポジウム，pp.34-36，2026．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;若林陽輝，&lt;strong&gt;中西凌大&lt;/strong&gt;，川上幸男，チューブを用いた湾曲型マニピュレータの検討，2026年度計測自動制御学会産業応用部門大会流体制御シンポジウム，pp.30-33，2026．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;中西凌大&lt;/strong&gt;，川上幸男，空気圧ハイブリッドグリッパの検討，2026年春季フルードパワーシステム講演会講演論文集，pp.89-91，2026．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;中谷槙之介，&lt;strong&gt;中西凌大&lt;/strong&gt;，村山栄治，川上幸男，PWM駆動を適用した空気圧シリンダメータアウト回路に関する検討，2026年春季フルードパワーシステム講演会講演論文集，pp.86-88，2026．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;中西凌大&lt;/strong&gt;，川上幸男，空気圧ハイブリッドグリッパの開発，2025年度計測自動制御学会産業応用部門大会流体制御シンポジウム．&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;国際会議&#34;&gt;国際会議&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Coming Soon&amp;hellip;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;受賞&#34;&gt;受賞&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;計測自動制御学会（SICE）産業応用部門2026年度大会流体計測シンポジウムベストプレゼンテーション賞&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;hr&gt;</description>
 			</item>
 			<item>
 				<title>Research Topics （研究内容）</title>
@@ -33,13 +61,6 @@
 				<pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/research/</guid>
 				<description>&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Coming Soon&amp;hellip;&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>最近のお知らせ</title>
-				<link>http://localhost:1313/posts/news1/</link>
-				<pubDate>Fri, 19 Jun 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/posts/news1/</guid>
-				<description>&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.06.19&lt;/strong&gt;&lt;br&gt;&#xA;日本フルードパワーシステム学会2026年度春季講演会にて2件の発表を行いました。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2025.11.25&lt;/strong&gt;&lt;br&gt;&#xA;計測自動制御学会（SICE）産業応用部門大会流体計測シンポジウムにて1件の発表を行いました。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
 				<title>日本フルードパワーシステム学会2026年度春季講演会にて2件の発表を行いました</title>
@@ -56,11 +77,18 @@
 				<description></description>
 			</item>
 			<item>
+				<title>SICE産業応用部門2026年度大会流体計測シンポジウムにて2件の発表を行いました</title>
+				<link>http://localhost:1313/posts/sice-2026/</link>
+				<pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/sice-2026/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>News</title>
 				<link>http://localhost:1313/news/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/news/</guid>
-				<description>&lt;h3 id=&#34;更新情報お知らせ一覧&#34;&gt;更新情報・お知らせ一覧&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.11.19&lt;/strong&gt;&#xA;[計測自動制御学会（SICE）産業応用部門大会2026年度流体計測シンポジウムにて2件の発表を行いました]&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.06.19&lt;/strong&gt;&lt;br&gt;&#xA;&lt;a href=&#34;./posts/jfps2026haru/&#34;&gt;日本フルードパワーシステム学会2026年度春季講演会にて2件の発表を行いました&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2025.11.25&lt;/strong&gt;&lt;br&gt;&#xA;&lt;a href=&#34;./posts/sice-2025/&#34;&gt;計測自動制御学会（SICE）産業応用部門大会流体計測シンポジウムにて1件の発表を行いました&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+				<description>&lt;h3 id=&#34;更新情報お知らせ一覧&#34;&gt;更新情報・お知らせ一覧&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.12.05&lt;/strong&gt;&#xA;&lt;a href=&#34;./posts/denki2026.md&#34;&gt;電気学会産業計測研究会にて共著者が1件の発表を行いました．&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.11.27&lt;/strong&gt;&#xA;&lt;a href=&#34;./posts/JFPS2026aki.md&#34;&gt;日本フルードパワーシステム学会2026年度秋季講演会にて1件の発表を行いました&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.11.19&lt;/strong&gt;&#xA;&lt;a href=&#34;./posts/sice2026award.md&#34;&gt;計測自動制御学会（SICE）産業応用部門大会2026年度流体計測シンポジウムにてベストプレゼンテーション賞を受賞しました&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.11.19&lt;/strong&gt;&#xA;&lt;a href=&#34;./posts/sice-2026.md&#34;&gt;計測自動制御学会（SICE）産業応用部門大会2026年度流体計測シンポジウムにて2件の発表を行いました&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2026.06.19&lt;/strong&gt;&lt;br&gt;&#xA;&lt;a href=&#34;./posts/jfps2026haru/&#34;&gt;日本フルードパワーシステム学会2026年度春季講演会にて2件の発表を行いました&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;2025.11.25&lt;/strong&gt;&lt;br&gt;&#xA;&lt;a href=&#34;./posts/sice-2025/&#34;&gt;計測自動制御学会（SICE）産業応用部門大会流体計測シンポジウムにて1件の発表を行いました&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 	</channel>
 </rss>
