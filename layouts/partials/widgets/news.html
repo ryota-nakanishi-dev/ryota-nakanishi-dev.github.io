@@ -2,7 +2,7 @@
 	<h4 class="widget__title">最近のお知らせ</h4>
 	<div class="widget__content">
 		<ul style="list-style: none; padding-left: 0; margin: 0; font-size: 0.9rem; line-height: 1.6;">
-			{{ range first 5 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+			{{ range first 6 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
 			<li style="margin-bottom: 12px;">
 				<span style="color: #666; font-size: 0.8rem; display: block;">{{ .Date.Format "2006.01.02" }}</span>
 				<a href="{{ .RelPermalink }}" style="color: #002147; font-weight: 600; text-decoration: none;">
