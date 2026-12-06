@@ -28,5 +28,5 @@ draft: false
 
 ## 連絡先・リンク（Contact & Links）
 
-* **Email**: `bq21043@shibaura-it.ac.jp`
+* **Email**: `bq21043[at]shibaura-it.ac.jp`
 * **GitHub**: [github.com/ryota-nakanishi-dev](https://github.com/ryota-nakanishi-dev)
