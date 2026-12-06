@@ -57,5 +57,5 @@ mainSections = []
     single = "right"
     widgets = ["news"]
 
-#[markup.goldmark.renderer]
+# [markup.goldmark.renderer]
 # unsafe = true
